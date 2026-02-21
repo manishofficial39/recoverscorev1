@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /assess/
+Disallow: /remediations
+Disallow: /team
+Disallow: /settings
+
+Sitemap: https://recoverscore.com/sitemap.xml
